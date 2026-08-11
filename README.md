@@ -18,7 +18,7 @@
 ## 🧠 About Me
 
 - 🎓 **Master in Computer Science**, Oregon State University
-- 🔬 Interests: **LLMs**, **Causal Inference** and **AI Safety**
+- 🔬 Interests: **LLMs**, **Causal Inferene** and **AI Safety** 
 - ☁️ Building production-grade **multi-agent AI systems on AWS**
 - 📄 Published at **NeurIPS 2025** and **AAAI 2025**
 - 🌱 Currently: Research Intern, Causal Inference . AI Engineer
