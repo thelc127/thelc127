@@ -19,10 +19,10 @@
  
 I build LLM agents and test whether they can be trusted.
  
-- 🔬 **Now:** Causal Inference Research Intern, plus independent AI safety research on how agents respond to correction
+- 🔬 **Now:** Causal Inference Research Engineer, Independent AI safety researcher
 - ☁️ **Previously:** AI Engineer at Oregon State University, where I built and deployed a multi-agent system on AWS
 - 🎓 **MS in Computer Science**, Oregon State University
-- 📄 Papers at **AAAI 2025** (causal inference for supply chain resilience) and the **NeurIPS 2025 WiML Workshop** (causal discovery for climate)
+- 📄 Papers at **AAAI 2025 Bridge** (causal inference for supply chain resilience) and the **NeurIPS 2025 WiML Workshop** (causal discovery for climate)
 - ⚡ **Fun fact:** I won a government research grant for an AI project right after my undergrad
  
 ---
