@@ -73,6 +73,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| [Comply or Relapse](https://github.com/thelc127/comply-or-relapse) | AI safety evaluation of whether LLM agents caught breaking a rule undo the violation when told to, and keep it undone (3 open-weight models, 1,470 episodes) | Python, Inspect AI, vLLM, Unsloth, TRL, Slurm |
 | [AMIE — Academic Manuscript IP Evaluator](https://github.com/thelc127/amie-aws) | Multi-agent LLM app on AWS SAM with A2A protocol deployed on Vercel | Python, AWS Bedrock, LangChain, Vercel |
 | [CausalEarthNet](https://github.com/thelc127/CausalEarthNet) | Hypergraph-based causal discovery for climate systems | Python, pandas, Information Theory, Statistics, Causality |
 
